@@ -103,6 +103,8 @@ Is that a problem, because StoreName is not changed?
 
 ## Changelog
 
+1.3.37 Fixed saving of different data types
+
 1.3.34 Fixed JsonMaxStringLength issue
 
 1.3.34 Bugfix
