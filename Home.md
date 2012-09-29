@@ -1,5 +1,4 @@
-
-# DDSAdmin for EPiServer CMS
+## DDSAdmin for EPiServer CMS
 
 DDSAdmin is dynamic data store(DDS) create, read, update, delete(CRUD) editor for EPiServer CMS 6.
 
