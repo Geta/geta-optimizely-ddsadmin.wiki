@@ -1,6 +1,4 @@
-## DDSAdmin for EPiServer CMS
-
-DDSAdmin is dynamic data store(DDS) create, read, update, delete(CRUD) editor for EPiServer CMS 6.
+DDSAdmin is dynamic data store's (DDS) create, read, update, delete (CRUD) editor for EPiServer CMS 6.
 
 **Warring: this module is for EPiServer administrators only who knows what they are doing with DDS otherwise there can be dramatic consequences**
 
