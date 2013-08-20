@@ -13,8 +13,9 @@ The latest version is available on the EPiServer NuGet feed. You can use the ter
 ## Installation
 
 1. Install DDSAdmin via NuGet in Visual Studio. Ensure that you also install the required dependencies.
-2. Rebuild your solution.
-3. Start editing your EPiServer DDSes. It will be available in CMS menu: Geta->DDS Admin.
+2. Ensure that you have proper jQuery, jQuery UI and jQuery Validation scripts referenced in DdsAdmin.aspx and Menu.aspx.
+3. Rebuild your solution.
+4. Start editing your EPiServer DDSes. It will be available in CMS menu: Geta->DDS Admin.
 
 ## Authorization
 One of following:
@@ -102,6 +103,7 @@ Is that a problem, because StoreName is not changed?
 * implement support for other property types than: InlinePropertyMap
 
 ## Changelog
+1.3.42 Upgraded jQuery, jQuery UI, jQuery Validation. Changed dependencies on jQuery, jQuery UI, jQuery Validation so that those are not dependent on specific version - source code uses default version, but if project uses different library version, it should be changed manually.
 
 1.3.37 Fixed saving of different data types
 
