@@ -103,6 +103,7 @@ Is that a problem, because StoreName is not changed?
 * implement support for other property types than: InlinePropertyMap
 
 ## Changelog
+7.0.0 Port to EPiServer v7
 1.3.42 Upgraded jQuery, jQuery UI, jQuery Validation. Changed dependencies on jQuery, jQuery UI, jQuery Validation so that those are not dependent on specific version - source code uses default version, but if project uses different library version, it should be changed manually.
 
 1.3.37 Fixed saving of different data types
