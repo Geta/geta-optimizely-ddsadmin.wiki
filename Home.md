@@ -78,6 +78,13 @@ http://episerver/Modules/Geta.DdsAdmin/Admin/DdsAdmin.aspx?Store=DashboardLayout
 ```
 ![Custom message and header](//raw.github.com/Geta/opensource/master/Geta.DdsAdmin/Screenshots/DdsAdminCustomHeaderAndMessage.png)
 
+* FilterColumn and Filter - Do and exact filter by specific column, both must be filled for this to be used: 
+```
+https://episerver/Modules/Geta.DdsAdmin/Admin/DdsAdmin.aspx?Store=DashboardLayoutPartStore&HideColumns=0&FilterColumn=ContactFormId&Filter=3b5cc7ef-9a89-40f9-93fc-6e02ba2f4d85
+```
+
+
+
 ## Limitations
 
 1. Currently only InlinePropertyMap is editable all others are read-only, if you will try to save store that have other PropertyMap types it will result in error message
